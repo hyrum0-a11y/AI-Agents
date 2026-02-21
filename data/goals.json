@@ -1,0 +1,35 @@
+[
+  {
+    "id": "goal-1",
+    "title": "Read 12 books this year",
+    "description": "Read one book per month to hit 12 by December",
+    "target": 12,
+    "current": 3,
+    "unit": "books",
+    "frequency": "monthly",
+    "deadline": "2026-12-31",
+    "lastChecked": "2026-02-20T15:18:39.648Z"
+  },
+  {
+    "id": "goal-2",
+    "title": "Exercise 4x per week",
+    "description": "Maintain consistent workout schedule",
+    "target": 4,
+    "current": 2,
+    "unit": "sessions/week",
+    "frequency": "weekly",
+    "deadline": "2026-12-31",
+    "lastChecked": "2026-02-20T15:18:39.648Z"
+  },
+  {
+    "id": "goal-3",
+    "title": "Complete online course",
+    "description": "Finish the machine learning course on Coursera",
+    "target": 100,
+    "current": 65,
+    "unit": "percent",
+    "frequency": "daily",
+    "deadline": "2026-04-30",
+    "lastChecked": "2026-02-20T15:18:39.648Z"
+  }
+]

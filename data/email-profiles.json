@@ -1,0 +1,21 @@
+[
+  {
+    "id": "profile-1",
+    "name": "Job Postings",
+    "sheetTab": "JobTracker",
+    "profileType": "job-posting",
+    "senders": [
+      "linkedin.com",
+      "indeed.com",
+      "glassdoor.com",
+      "ziprecruiter.com"
+    ],
+    "keywords": [],
+    "timeframeDays": 7,
+    "readFilter": "unread",
+    "maxResults": 25,
+    "markAsRead": true,
+    "enabled": true,
+    "lastRun": null
+  }
+]
